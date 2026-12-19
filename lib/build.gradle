@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2023-2026 Jost Herkenhoff
+// SPDX-License-Identifier: GPL-2.0-or-later
+
 plugins {
     id 'com.android.library'
     id 'maven-publish'
@@ -12,8 +15,8 @@ android {
 
     defaultConfig {
         minSdk 26
-        versionCode 5
-        versionName "5.13.1-1"
+        versionCode 6
+        versionName "5.13.2-1"
 
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
         externalNativeBuild {
@@ -50,7 +53,7 @@ mavenPublishing {
     publishToMavenCentral()
     signAllPublications()
 
-    coordinates("com.jherkenhoff", "libqalculate", "5.13.1-1")
+    coordinates("com.jherkenhoff", "libqalculate", "5.13.2-1")
 
     pom {
         name = rootProject.name
