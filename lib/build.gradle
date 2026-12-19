@@ -59,7 +59,7 @@ mavenPublishing {
         inceptionYear = '2023'
         licenses {
             license {
-                name = 'GPL-2.0'
+                name = 'GPL-2.0-or-later'
                 url = 'https://www.gnu.org/licenses/old-licenses/gpl-2.0.txt'
                 distribution = 'repo'
             }
